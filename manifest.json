@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "نور الحفظ - خطة حفظ القرآن الكريم",
+  "short_name": "نور الحفظ",
+  "description": "ورد يومي ثابت لحفظ القرآن الكريم مع استماع آية بآية ومراجعة منتظمة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#0f766e",
+  "categories": ["education", "books", "lifestyle"]
+}
